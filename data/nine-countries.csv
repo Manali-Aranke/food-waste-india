@@ -1,0 +1,28 @@
+country,sector,tonnes,kg_per_person
+Bangladesh,Household,10618232.96,64.15
+Bangladesh,Out of home,544436.36,3.29
+Bangladesh,Retail,2550079.84,15.41
+Bhutan,Household,60000.16,78.18
+Bhutan,Out of home,21098.25,27.49
+Bhutan,Retail,11935.06,15.55
+China,Household,91646212.71,64.45
+China,Out of home,65377740.84,45.98
+China,Retail,22424704.82,15.77
+Germany,Household,6263775,75.33
+Germany,Out of home,1718432.88,20.67
+Germany,Retail,498243.85,5.99
+India,Household,68760163.39,49.71
+India,Out of home,37778821.22,27.31
+India,Retail,21371086.75,15.45
+Nepal,Household,2249412.5,78.02
+Nepal,Out of home,790975.47,27.43
+Nepal,Retail,447446.61,15.52
+Pakistan,Household,15947644.68,71.42
+Pakistan,Out of home,5987613.56,26.82
+Pakistan,Retail,3387130.8,15.17
+United Kingdom,Household,5199825.4,77.87
+United Kingdom,Out of home,1114248.3,16.69
+United Kingdom,Retail,283626.84,4.25
+United States,Household,19359951.34,57.91
+United States,Out of home,20934827.07,62.62
+United States,Retail,5151313.19,15.41
