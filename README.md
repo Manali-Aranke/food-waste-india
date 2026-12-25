@@ -2,6 +2,28 @@
 
 India wastes more food than any country except China. Per person, it wastes less than almost any country in the world. Both statements come from the same table, and they point to different policy.
 
+**Tools:** Excel, Python. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
+
+## The 2023 original, in Excel
+
+![Food waste per person for nine countries, from my 2023 workbook](original-2023/excel-per-person-nine-countries.png)
+
+How I built it:
+
+1. Took the food waste estimates from UNEP's data platform.
+2. Kept the raw rows on one sheet: indicator, country, year and value.
+3. Made two smaller tables for nine countries (India, five neighbours and three developed countries), one in tonnes and one in kilograms per person. Each splits the waste into household, retail and out of home.
+4. Built a pivot table on each one and charted it as a column chart.
+5. Charted India's split between the three sectors as a pie chart.
+
+![Total food waste for the same nine countries](original-2023/excel-total-nine-countries.png)
+
+![India's food waste by sector](original-2023/excel-india-by-sector.png)
+
+The charts are from my 2023 report.
+
+## The 2026 rebuild
+
 ![Total against per person, nine countries](outputs/chart.png)
 
 ## The question
